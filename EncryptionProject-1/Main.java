@@ -17,9 +17,9 @@ class Main {
 
     char[] sub2 = new char[4];
     sub2[0] = '\u2160'; 
-    sub2[1] = '\u220D';  // Heart
-    sub2[2] = '\u265B';  // Spade
-    sub2[3] = '\u009F';  // Diamond
+    sub2[1] = '\u220D';
+    sub2[2] = '\u265B';
+    sub2[3] = '\u009F';
     
     String file = Input.readFile("Original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
